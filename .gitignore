@@ -1,0 +1,6 @@
+.venv/
+_src/
+ЗАМЕТКИ.md
+шпаргалка*.md
+.ipynb_checkpoints/
+__pycache__/
